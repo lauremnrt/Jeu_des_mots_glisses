@@ -1,0 +1,22 @@
+ReadMe : Voici 3 grilles à tester pour vérifier le bon fonctionnement du jeu. Par défaut, le fichier "partie enregistrée" contient uniquement la ligne suivante. Nous pouvons également tester de remplacer la grille test1 par une grille vide ou une grille où il ne reste qu'un seul mot
+
+
+CeFichierEstVideAucunePartieEnregistree
+
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+ ; ; ; ; ; ; ; ;
+E;P;I;C;E;A; ; ;
